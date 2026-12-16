@@ -1,0 +1,26 @@
+# Local settings, reviewed observations and caches
+/settings/
+/marmoset_tracker/reviewed_recordings.json
+__pycache__/
+*.pyc
+.marmoset_cache/
+.venv/
+
+# Analysis projects, embedded assets and temporary files
+*.mtp
+*.mtp-*
+*.marmo
+*.marmo-*
+.marmo_delete_*.tmp
+*.building
+
+# Input recordings and analysis outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.npz
+*.png
+*.svg
+*.pdf
