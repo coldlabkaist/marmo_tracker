@@ -32,5 +32,6 @@ Once the application starts, select one of the two analysis modes.
 
 <img width="628" height="212" alt="image" src="https://github.com/user-attachments/assets/a68b5138-9870-478c-bf61-81ec9ee90793" />
 
+## User guide
 - [**3D Tracking**](docs/3d-tracking.md) — Paired side and top video recordings
 - **2D Pose** — Single-view pose estimation results (CSV)
